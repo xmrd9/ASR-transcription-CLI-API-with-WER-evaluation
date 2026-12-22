@@ -1,0 +1,21 @@
+id,audio_path,reference,language,condition,hypothesis
+clip01,audio/clip01.wav,The library opens at nine on Monday morning.,en,clean,The library opens at 9 on Monday morning.
+clip02,audio/clip02.wav,Please place the blue folder beside the window.,en,clean,Please place the blue folder beside the window.
+clip03,audio/clip03.wav,Our garden has twelve small tomato plants.,en,clean,Our garden has 12 small tomato plants.
+clip04,audio/clip04.wav,The train leaves from platform four at noon.,en,clean,The train leaves from platform 4 at noon.
+clip05,audio/clip05.wav,"Maya ordered soup, bread, and a cup of tea.",en,clean,"My ordered soup, bread, and a cup of tea."
+clip06,audio/clip06.wav,A silver bicycle is parked near the front gate.,en,clean,A silver bicycle is parked near the front gate.
+clip07,audio/clip07.wav,The weather should be sunny after lunch today.,en,clean,The weather should be sunny after lunch today.
+clip08,audio/clip08.wav,Turn left at the bakery and walk two blocks.,en,clean,Turn left at the bakery and walk two blocks.
+clip09,audio/clip09.wav,Jordan wrote the meeting notes in a green notebook.,en,clean,Jordan wrote the meeting notes in a green notebook.
+clip10,audio/clip10.wav,"We need six lemons, fresh mint, and a little honey.",en,clean,"We need six lemons, fresh mint and a little honey."
+clip11,audio/clip11.wav,The museum closes early on the first Thursday.,en,synthetic_noise,The museum closes early on the first Thursday.
+clip12,audio/clip12.wav,A quiet fan is running beside the study desk.,en,synthetic_noise,A quiet fan is running beside the study desk.
+clip13,audio/clip13.wav,Please save the final chart as a picture file.,en,synthetic_noise,Please save the final chart as a picture file.
+clip14,audio/clip14.wav,The delivery arrived before the afternoon rain.,en,synthetic_noise,the delivery arrived before the afternoon rain.
+clip15,audio/clip15.wav,Nina will bring extra markers for the art class.,en,synthetic_noise,Nina will bring extra markers for the art class.
+clip16,audio/clip16.wav,The small wooden bridge crosses a shallow stream.,en,synthetic_noise,The small wooden bridge crosses a shallow stream.
+clip17,audio/clip17.wav,Our team starts practice at half past seven.,en,synthetic_noise,Our team starts practice at half past seven.
+clip18,audio/clip18.wav,There are three paper cups on the kitchen shelf.,en,synthetic_noise,There are three paper cups on the kitchen shelf.
+clip19,audio/clip19.wav,The blue bus stops outside the community center.,en,synthetic_noise,The blue bus stops outside the community center.
+clip20,audio/clip20.wav,I left my umbrella beside the coat rack.,en,synthetic_noise,I left my umbrella beside the coat rack.

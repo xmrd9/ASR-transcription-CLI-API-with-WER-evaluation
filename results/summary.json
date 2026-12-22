@@ -1,0 +1,14 @@
+{
+  "clips": 20,
+  "reference_words": 168,
+  "wer": 0.005952380952380952,
+  "wer_percent": 0.6,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "wer_percent_by_condition": {
+    "clean": 1.18,
+    "synthetic_noise": 0.0
+  },
+  "error_examples_available": 1
+}

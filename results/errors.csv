@@ -1,0 +1,2 @@
+id,condition,error_type,reference_token,hypothesis_token,reference,hypothesis
+clip05,clean,substitution,maya,my,"Maya ordered soup, bread, and a cup of tea.","My ordered soup, bread, and a cup of tea."
