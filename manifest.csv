@@ -1,0 +1,21 @@
+id,audio_path,reference,language,condition
+clip01,audio/clip01.wav,"The library opens at nine on Monday morning.",en,clean
+clip02,audio/clip02.wav,"Please place the blue folder beside the window.",en,clean
+clip03,audio/clip03.wav,"Our garden has twelve small tomato plants.",en,clean
+clip04,audio/clip04.wav,"The train leaves from platform four at noon.",en,clean
+clip05,audio/clip05.wav,"Maya ordered soup, bread, and a cup of tea.",en,clean
+clip06,audio/clip06.wav,"A silver bicycle is parked near the front gate.",en,clean
+clip07,audio/clip07.wav,"The weather should be sunny after lunch today.",en,clean
+clip08,audio/clip08.wav,"Turn left at the bakery and walk two blocks.",en,clean
+clip09,audio/clip09.wav,"Jordan wrote the meeting notes in a green notebook.",en,clean
+clip10,audio/clip10.wav,"We need six lemons, fresh mint, and a little honey.",en,clean
+clip11,audio/clip11.wav,"The museum closes early on the first Thursday.",en,synthetic_noise
+clip12,audio/clip12.wav,"A quiet fan is running beside the study desk.",en,synthetic_noise
+clip13,audio/clip13.wav,"Please save the final chart as a picture file.",en,synthetic_noise
+clip14,audio/clip14.wav,"The delivery arrived before the afternoon rain.",en,synthetic_noise
+clip15,audio/clip15.wav,"Nina will bring extra markers for the art class.",en,synthetic_noise
+clip16,audio/clip16.wav,"The small wooden bridge crosses a shallow stream.",en,synthetic_noise
+clip17,audio/clip17.wav,"Our team starts practice at half past seven.",en,synthetic_noise
+clip18,audio/clip18.wav,"There are three paper cups on the kitchen shelf.",en,synthetic_noise
+clip19,audio/clip19.wav,"The blue bus stops outside the community center.",en,synthetic_noise
+clip20,audio/clip20.wav,"I left my umbrella beside the coat rack.",en,synthetic_noise
