@@ -49,7 +49,6 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\create_noise_versions.ps1
 
 The first script uses the built-in `Microsoft Zira Desktop` English voice. The second adds deterministic moderate white hiss to clips 11–20 at about 12 dB signal-to-noise ratio. If that voice is unavailable on another Windows computer, choose an installed English voice in `generate_audio.ps1` or keep the provided WAV files.
 
-For a stronger study, you can replace or supplement these generated examples with 15–30 permission-cleared recordings, balancing clean audio, background noise, and different speakers/accents/speaking speeds. Keep the reference transcripts human-checked.
 
 ## 4. Transcribe the clips
 
