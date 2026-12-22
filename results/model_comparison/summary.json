@@ -1,0 +1,17 @@
+{
+  "clips": 20,
+  "wer_percent": {
+    "base": 0.6,
+    "small": 0.0
+  },
+  "wer_percent_by_condition": {
+    "base": {
+      "clean": 1.18,
+      "synthetic_noise": 0.0
+    },
+    "small": {
+      "clean": 0.0,
+      "synthetic_noise": 0.0
+    }
+  }
+}

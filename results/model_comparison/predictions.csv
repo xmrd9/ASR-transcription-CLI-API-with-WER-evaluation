@@ -1,0 +1,21 @@
+id,condition,reference,hypothesis_base,hypothesis_small
+clip01,clean,The library opens at nine on Monday morning.,the library opens at 9 on monday morning,the library opens at 9 on monday morning
+clip02,clean,Please place the blue folder beside the window.,please place the blue folder beside the window,please place the blue folder beside the window
+clip03,clean,Our garden has twelve small tomato plants.,our garden has 12 small tomato plants,our garden has 12 small tomato plants
+clip04,clean,The train leaves from platform four at noon.,the train leaves from platform 4 at noon,the train leaves from platform 4 at noon
+clip05,clean,"Maya ordered soup, bread, and a cup of tea.",my ordered soup bread and a cup of tea,maya ordered soup bread and a cup of tea
+clip06,clean,A silver bicycle is parked near the front gate.,a silver bicycle is parked near the front gate,a silver bicycle is parked near the front gate
+clip07,clean,The weather should be sunny after lunch today.,the weather should be sunny after lunch today,the weather should be sunny after lunch today
+clip08,clean,Turn left at the bakery and walk two blocks.,turn left at the bakery and walk 2 blocks,turn left at the bakery and walk 2 blocks
+clip09,clean,Jordan wrote the meeting notes in a green notebook.,jordan wrote the meeting notes in a green notebook,jordan wrote the meeting notes in a green notebook
+clip10,clean,"We need six lemons, fresh mint, and a little honey.",we need 6 lemons fresh mint and a little honey,we need 6 lemons fresh mint and a little honey
+clip11,synthetic_noise,The museum closes early on the first Thursday.,the museum closes early on the first thursday,the museum closes early on the first thursday
+clip12,synthetic_noise,A quiet fan is running beside the study desk.,a quiet fan is running beside the study desk,a quiet fan is running beside the study desk
+clip13,synthetic_noise,Please save the final chart as a picture file.,please save the final chart as a picture file,please save the final chart as a picture file
+clip14,synthetic_noise,The delivery arrived before the afternoon rain.,the delivery arrived before the afternoon rain,the delivery arrived before the afternoon rain
+clip15,synthetic_noise,Nina will bring extra markers for the art class.,nina will bring extra markers for the art class,nina will bring extra markers for the art class
+clip16,synthetic_noise,The small wooden bridge crosses a shallow stream.,the small wooden bridge crosses a shallow stream,the small wooden bridge crosses a shallow stream
+clip17,synthetic_noise,Our team starts practice at half past seven.,our team starts practice at half past 7,our team starts practice at half past 7
+clip18,synthetic_noise,There are three paper cups on the kitchen shelf.,there are 3 paper cups on the kitchen shelf,there are 3 paper cups on the kitchen shelf
+clip19,synthetic_noise,The blue bus stops outside the community center.,the blue bus stops outside the community center,the blue bus stops outside the community center
+clip20,synthetic_noise,I left my umbrella beside the coat rack.,i left my umbrella beside the coat rack,i left my umbrella beside the coat rack
